@@ -1,0 +1,15 @@
+{
+  "name": "Сундук · плакат A4",
+  "id": "983310069002053657",
+  "api": "1.0.0",
+  "main": "code.js",
+  "editorType": [
+    "figma"
+  ],
+  "documentAccess": "dynamic-page",
+  "networkAccess": {
+    "allowedDomains": [
+      "none"
+    ]
+  }
+}
